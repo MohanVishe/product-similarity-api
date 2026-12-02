@@ -1,4 +1,4 @@
-# 🔍 Product Similarity API
+# Product Similarity API
 
 **Product search over descriptions by meaning, by keyword, or both, with price, rating and *"not X"* exclusions applied inside the query.**
 
@@ -7,6 +7,8 @@
 [![Chroma](https://img.shields.io/badge/Chroma-FF6B6B?style=flat-square)](https://trychroma.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
 [![CI](https://github.com/MohanVishe/product-similarity-api/actions/workflows/ci.yml/badge.svg)](https://github.com/MohanVishe/product-similarity-api/actions/workflows/ci.yml)
+
+**Project page:** [mohanvishe.vercel.app/projects/product-similarity-api](https://mohanvishe.vercel.app/projects/product-similarity-api) · more projects at [mohanvishe.vercel.app](https://mohanvishe.vercel.app)
 
 ---
 
